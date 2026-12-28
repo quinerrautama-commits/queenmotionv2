@@ -1,0 +1,17 @@
+/* Penyesuaian untuk layar lebar dan tetikus */
+body{overflow-y:scroll}
+button:hover{filter:brightness(.97)}.ikon:hover{background:var(--muda);filter:none}.utama:hover{filter:brightness(1.12)}.utama.lecut:hover{filter:brightness(.95)}.proyek:hover b{text-decoration:underline}
+#lembar{align-items:center;padding:20px}#lembar>div{border-radius:26px}
+@media(min-width:820px){
+  #layar{max-width:760px;padding-bottom:110px}
+  [data-layar=video] #layar,[data-layar=naskah] #layar{max-width:1080px}
+  [data-layar=video] #layar{display:grid;grid-template-columns:minmax(300px,5fr) 7fr;gap:0 44px;align-items:start;align-content:start}
+  [data-layar=video] .atas{grid-column:1/-1}.kiri{position:sticky;top:68px}.kiri .putar canvas{max-height:calc(100vh - 220px)}.kanan2>h2:first-of-type{margin-top:4px}
+  #ad{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}#ad .adegan{margin:0}#ad+.kedua{margin-top:16px}
+  .kisigaya{grid-template-columns:repeat(6,1fr)}.kisigaya.ringkas .gy:nth-child(n+7){display:block}#sg{display:none}.kel{flex-wrap:wrap;margin:0;padding:2px 0}[data-layar=video] .kisigaya{grid-template-columns:repeat(4,1fr)}
+  .tokoh{grid-template-columns:repeat(6,1fr)}[data-layar=video] .tokoh{grid-template-columns:repeat(5,1fr)}
+  .bawah>div{max-width:760px;justify-content:flex-end}[data-layar=video] .bawah>div,[data-layar=naskah] .bawah>div{max-width:1044px}.bawah .utama{flex:none;min-width:240px}
+  .mulai{padding:34px 32px 30px}.mulai .utama{width:auto;min-width:200px}h1{font-size:40px}
+}
+.gy:hover img{outline-color:var(--garis)}.gy[aria-pressed=true]:hover img{outline-color:var(--utama)}
+.tkh:hover .gbr{outline-color:var(--garis)}.tkh[aria-pressed=true]:hover .gbr{outline-color:var(--utama)}
